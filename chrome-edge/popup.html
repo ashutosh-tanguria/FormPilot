@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><title>FormPilot</title
+  ><link rel="stylesheet" href="style.css" />
+  <body class="popup">
+    <header>
+      <img src="icons/48.png" width="33" alt="" />FormPilot<button
+        id="settings"
+        aria-label="Settings"
+      >
+        <svg
+          width="21"
+          height="21"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+        >
+          <path d="M3 7h4m4 0h10M3 17h10m4 0h4" />
+          <circle cx="9" cy="7" r="2.5" />
+          <circle cx="15" cy="17" r="2.5" />
+        </svg>
+      </button>
+    </header>
+    <main aria-live="polite">
+      <div id="site"></div>
+      <h1 id="status">Looking for a form…</h1>
+      <p id="detail">Checking this page</p>
+      <small hidden id="note"></small
+      ><select id="choice" aria-label="Form to fill" hidden></select>
+    </main>
+    <label class="personal"
+      ><span
+        >Personalize answers<small id="hint"
+          >Share relevant page text with AI</small
+        ></span
+      ><input type="checkbox" role="switch" id="personalize" disabled
+    /></label>
+    <div id="approvals"></div>
+    <button class="primary" disabled id="fill">✦　Fill Form</button>
+    <footer>
+      <span id="mode">On this device</span
+      ><button hidden id="cancel">Cancel</button
+      ><button hidden id="undo">Undo</button>
+    </footer>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
