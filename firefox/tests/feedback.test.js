@@ -1,0 +1,14 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {feedbackDraft} from '../src/feedback.js';import {validate} from '../src/engine.js';
+const opt=xs=>xs.map((label,i)=>({id:'v'+i,label}));const f={erpFeedback:true,kind:'radio',label:'Teaching quality',options:opt(['Strongly disagree','Disagree','Neutral','Agree','Strongly agree'])};const draft=(x,s='positive',o={})=>feedbackDraft(x,{sentiment:s,...o});
+for(const [s,v] of [['positive','v4'],['neutral','v2'],['critical','v0']])test('exact rating '+s,()=>assert.equal(draft(f,s).value,v));
+test('reversed order independent',()=>assert.equal(draft({...f,options:[...f.options].reverse()}).value,'v4'));
+test('strongly disagree not matched by agree substring',()=>assert.equal(draft(f).value,'v4'));
+test('numeric ambiguous by default',()=>assert.equal(draft({...f,options:opt(['1','2','3','4','5'])}),null));
+for(const [numeric,v] of [['high','v4'],['low','v0']])test('confirmed numeric scale '+numeric,()=>assert.equal(draft({...f,options:opt(['1','2','3','4','5'])},'positive',{numeric}).value,v));
+test('negative wording remains manual',()=>assert.equal(draft({...f,label:'The instructor was not helpful'}),null));
+test('no midpoint no neutral choice',()=>assert.equal(draft({...f,options:opt(['Excellent','Good','Poor','Very poor'])},'neutral'),null));
+test('ambiguous optima not guessed',()=>assert.equal(draft({...f,options:opt(['Too slow','Optimum','Too fast'])}),null));
+test('duplicate rating scores not guessed',()=>assert.equal(draft({...f,options:opt(['Good','Agree','Poor'])}),null));
+test('non ERP, occupied and review fields untouched',()=>{for(const x of [{erpFeedback:false},{occupied:true},{review:true}])assert.equal(draft({...f,...x}),null)});
+test('comment not invented and minimum words enforced',()=>{const t={erpFeedback:true,kind:'textarea',minWords:10};assert.equal(draft(t),null);assert.equal(draft(t,'neutral',{comment:'Too short'}),null);const comment='The lectures were useful and I would appreciate more worked examples.';assert.equal(draft(t,'neutral',{comment}).value,comment);assert.match(validate(t,'Too short'),/10 words/);assert.equal(validate(t,comment),'');});
+test('comment maximum chars enforced',()=>assert.equal(draft({erpFeedback:true,kind:'textarea',maxLength:3},'neutral',{comment:'too long'}),null));
