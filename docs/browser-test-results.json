@@ -1,0 +1,94 @@
+[
+  {
+    "test": "native fields",
+    "pass": true
+  },
+  {
+    "test": "shadow DOM",
+    "pass": true
+  },
+  {
+    "test": "protected excluded",
+    "pass": true
+  },
+  {
+    "test": "protected value not leaked",
+    "pass": true
+  },
+  {
+    "test": "existing detected",
+    "pass": true
+  },
+  {
+    "test": "disabled skipped",
+    "pass": true
+  },
+  {
+    "test": "text fill",
+    "pass": true
+  },
+  {
+    "test": "existing preserved",
+    "pass": true
+  },
+  {
+    "test": "review blocked",
+    "pass": true
+  },
+  {
+    "test": "radio fill",
+    "pass": true
+  },
+  {
+    "test": "select fill",
+    "pass": true
+  },
+  {
+    "test": "conditional rescan",
+    "pass": true
+  },
+  {
+    "test": "undo",
+    "pass": true
+  },
+  {
+    "test": "stale document blocked",
+    "pass": true
+  },
+  {
+    "test": "stress 1",
+    "pass": true,
+    "scan_ms": 9.16,
+    "fill_ms": 6.2
+  },
+  {
+    "test": "stress 10",
+    "pass": true,
+    "scan_ms": 18.78,
+    "fill_ms": 36.31
+  },
+  {
+    "test": "stress 50",
+    "pass": true,
+    "scan_ms": 60.93,
+    "fill_ms": 223.08
+  },
+  {
+    "test": "stress 100",
+    "pass": true,
+    "scan_ms": 59.54,
+    "fill_ms": 566.2
+  },
+  {
+    "test": "stress 250",
+    "pass": true,
+    "scan_ms": 303.84,
+    "fill_ms": 1316.58
+  },
+  {
+    "test": "stress 500",
+    "pass": true,
+    "scan_ms": 1231.49,
+    "fill_ms": 2956.76
+  }
+]

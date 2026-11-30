@@ -1,0 +1,84 @@
+[
+  {
+    "test": "ERP host recognized",
+    "pass": true
+  },
+  {
+    "test": "subject and faculty selectors excluded",
+    "pass": true
+  },
+  {
+    "test": "question row labels detected",
+    "pass": true
+  },
+  {
+    "test": "header options extracted",
+    "pass": true
+  },
+  {
+    "test": "minimum word rule extracted",
+    "pass": true
+  },
+  {
+    "test": "captcha protected",
+    "pass": true
+  },
+  {
+    "test": "positive choice not positional",
+    "pass": true
+  },
+  {
+    "test": "ERP radio rating actually selected",
+    "pass": true
+  },
+  {
+    "test": "different question group independent",
+    "pass": true
+  },
+  {
+    "test": "existing rating preserved",
+    "pass": true
+  },
+  {
+    "test": "short comment rejected before writing",
+    "pass": true
+  },
+  {
+    "test": "valid comment applied",
+    "pass": true
+  },
+  {
+    "test": "dropdown correct rating",
+    "pass": true
+  },
+  {
+    "test": "no selector or submit clicks",
+    "pass": true
+  },
+  {
+    "test": "undo feedback",
+    "pass": true
+  },
+  {
+    "test": "stale instructor selection blocks filling",
+    "pass": true
+  },
+  {
+    "test": "faculty selection pending",
+    "pass": true
+  },
+  {
+    "test": "lookalike host rejected",
+    "pass": true
+  },
+  {
+    "test": "500 independent legacy rating rows scanned",
+    "pass": true,
+    "scan_ms": 2656.2
+  },
+  {
+    "test": "500 legacy ratings filled and verified",
+    "pass": true,
+    "fill_ms": 3334.8
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "name": "formpilot-firefox",
+  "private": true,
+  "version": "0.4.1",
+  "description": "Firefox version of FormPilot: personal AI form workspace",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}

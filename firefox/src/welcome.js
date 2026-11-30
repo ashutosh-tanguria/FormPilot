@@ -1,0 +1,1 @@
+import {api} from './platform.js';const {theme}=await api.storage.local.get('theme');document.documentElement.dataset.theme=theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');

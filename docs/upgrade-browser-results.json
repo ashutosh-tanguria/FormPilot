@@ -1,0 +1,30 @@
+[
+  {
+    "test": "ordinary group classified as low risk",
+    "pass": true
+  },
+  {
+    "test": "subscription stays review-only",
+    "pass": true
+  },
+  {
+    "test": "subscription not auto-filled",
+    "pass": true
+  },
+  {
+    "test": "ordinary choices auto-fill",
+    "pass": true
+  },
+  {
+    "test": "linked visible ARIA listbox discovered",
+    "pass": true
+  },
+  {
+    "test": "ARIA option clicked and verified",
+    "pass": true
+  },
+  {
+    "test": "no submit triggered",
+    "pass": true
+  }
+]
