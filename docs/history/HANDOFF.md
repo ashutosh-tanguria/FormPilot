@@ -1,0 +1,11 @@
+# Developer handoff / next release gates
+
+Version 0.1.0: initial native MV3 preview; profile management, BYOK settings, lexical retrieval, draft generation, bounded validation loop, generic form scan/fill/undo, local receipt history, offline help and basic draggable count panel. UI approximates compact utility design; original Vidshelf source was not provided.
+
+1. On a developer machine, load the packaged extension and test toolbar → workspace → scan → exact-fact fill on a local HTTPS or loopback form. Test with Chrome, Edge and Brave. Confirm activeTab persists when the review workspace opens. Verify optional provider permission grants, key isolation, and CSP.
+2. Install dependencies and compile the optional LangGraph module. Replace the native pipeline only after parity tests. Introduce actual React/TypeScript UI, Vitest and JS Playwright, pinned lockfile, dependency review and bundle audit. Add LangChain document loaders and actual semantic retrieval if needed.
+3. Implement adapter contracts for each requested site against non-submitting fixtures and verify real pages safely. Expand tests for controlled React widgets, searchable dropdowns, matrix fields, frame permissions, DOM replacement, oversized context, session restarts, keyboard navigation and malicious pages.
+4. Implement opt-in PDF/DOCX parsing with limits, per-field instructions, profile JSON reimport, configurable provider fallback, richer source evidence and user-confirmed submission receipts. Perform privacy/security review, threat model, store policy and accessibility review. Do not advertise unsupported features.
+5. Run live provider tests using your own keys and synthetic context first. Measure memory, token costs, latency, large complex form success and regressions. Add fault injection and repeat tests across releases.
+
+Blockers encountered during this build: npm registry DNS failure EAI_AGAIN; Chromium administrative policies blocked chrome://extensions and local HTTP fixture navigation, so installed integration could not be exercised. Browser fixtures were injected into ordinary blank pages via Playwright set_content. This is actual Chromium DOM execution, not installed extension verification. See test logs. No real user data, paid API requests, or form submissions were used.
