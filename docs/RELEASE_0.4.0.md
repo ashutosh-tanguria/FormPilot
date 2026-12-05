@@ -1,0 +1,24 @@
+# FormPilot 0.4.0 — ERP feedback and legacy form update
+
+This release extends 0.3.0. The supplied `erp-feedback-automator-main.zip` (archive commit `861ffd556e8430a25783f6c45e76a11d22075d4a`, IIT Kharagpur Students, MIT) was inspected, especially its README and content script. The reference uses subject/faculty radio exclusions, per-instructor selection, positive/neutral/critical modes, minimum-ten-word text comments, dropdowns and manual CAPTCHA/submission. This implementation uses independently written logic integrated into the existing FormPilot scanner and review workflow, not the reference's index-based fallback or canned claims about instructors.
+
+## What's new
+- ERP-specific popup action and review workspace panel, exact institutional host suffix checking, visible subject/faculty selection guard and stale-selector protection. The scope revision prevents restoring drafts from a previously selected instructor after a rescan.
+- Native table question labels and header option labels, including unlabeled legacy radios and row grouping where names are missing. Explicit rating labels are matched exactly; numeric scale direction requires the user to confirm it. Ambiguous choices, negative wording and unknown scales are left for manual review. Heuristics cannot interpret all question semantics.
+- Local feedback drafting supports Good, Neutral and Critical ratings selected by the user and optional user-authored comments. No AI request or API key required for this mode. The user must verify each draft, including whether a comment fits the question. No invented feedback and no CAPTCHA/submission automation.
+- Minimum word constraints recognized from nearby question text or described-by text; checked before applying. Existing native form constraints and undo preserved.
+- Prior stale drafts cleared before regeneration, preventing reuse of a previous generated value when a new generation fails or is budget-limited. Auto-fill does not overwrite occupied fields.
+- Existing orange/charcoal UI, onboarding, provider integrations, support link and local review retained. Onboarding and Help now explain ERP mode.
+
+## Verification performed
+- 55/55 Node unit and mocked-platform tests.
+- 20/20 original Chromium DOM fixture assertions, 26/26 additional edge-case assertions, 7/7 custom-control fixture assertions.
+- 20/20 new ERP-style Chromium fixture assertions: host check, subject/faculty exclusion, table questions and headers, minimum words, protected CAPTCHA, order-independent ratings, actual radio/select values, independent groups, existing answers, valid/invalid comments, no navigation or submit, undo, stale faculty and pending selection, host lookalike, 500 rating rows scanned and filled.
+- Total: 128/128 checks across these suites. ERP fixture is synthetic, inferred from the uploaded source's documented behaviors; no actual ERP HTML, login, records or submission were accessed. A policy blocked navigation even for intercepted URLs, so the ERP host branch was tested with a substituted hostname input in the test script only; the shipped scanner is unmodified at runtime. Browser runtime integration and live provider verification remain unverified. Firefox is unavailable in the environment.
+- Timing is machine-specific, excludes AI. See JSON raw logs in docs. Native form cap remains 500 logical fields per accessible frame. The ERP stress fixture includes 500 independent rating rows / 2,500 radio elements.
+
+## Install and use
+Extract Chromium ZIP and use Load unpacked in chrome://extensions or edge://extensions. Firefox desktop 140+ uses about:debugging → This Firefox → Load Temporary Add-on, selecting the ZIP. Permanent Firefox distribution requires signing. Open ERP, choose the course and faculty yourself, then FormPilot → ERP feedback · local mode. Select a genuine rating, choose numeric direction only if the form clearly documents it, optionally provide your own comment, and click Prepare feedback (review) or Prepare & fill (confirmation). Inspect the original form; complete CAPTCHA and submit yourself. Repeat for other instructors. Rescan after any navigation or instructor change.
+
+## Remaining release gates
+No universal compatibility guarantee. Closed shadow DOM, cross-origin inaccessible frames, image/CAPTCHA controls, uploads, unsupported custom controls, arbitrary click navigation and site-specific behaviors remain manual or unsupported. The scanner relies on heuristic label/selector matching, and subject/faculty changes are guarded for controls recognized at scan time. More live ERP variants and actual HTML are needed to certify compatibility. The packaged extension still uses native JS, not the unbuilt experimental LangChain/LangGraph integration. Live API keys/models and installed Firefox/Chromium workflows, AMO lint/signing and browser-store review are pending. This is an engineering release, not a production certification.

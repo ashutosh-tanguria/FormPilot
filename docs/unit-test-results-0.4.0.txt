@@ -1,0 +1,344 @@
+
+> formpilot@0.4.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: exact fact local
+ok 1 - exact fact local
+  ---
+  duration_ms: 2.752746
+  type: 'test'
+  ...
+# Subtest: review blocks exact fact
+ok 2 - review blocks exact fact
+  ---
+  duration_ms: 0.183426
+  type: 'test'
+  ...
+# Subtest: max length
+ok 3 - max length
+  ---
+  duration_ms: 0.207032
+  type: 'test'
+  ...
+# Subtest: numeric bounds
+ok 4 - numeric bounds
+  ---
+  duration_ms: 0.104097
+  type: 'test'
+  ...
+# Subtest: numeric step
+ok 5 - numeric step
+  ---
+  duration_ms: 0.195124
+  type: 'test'
+  ...
+# Subtest: option IDs only
+ok 6 - option IDs only
+  ---
+  duration_ms: 0.111498
+  type: 'test'
+  ...
+# Subtest: multiple options
+ok 7 - multiple options
+  ---
+  duration_ms: 0.0933
+  type: 'test'
+  ...
+# Subtest: no duplicate options
+ok 8 - no duplicate options
+  ---
+  duration_ms: 0.07912
+  type: 'test'
+  ...
+# Subtest: bad email
+ok 9 - bad email
+  ---
+  duration_ms: 0.744731
+  type: 'test'
+  ...
+# Subtest: unsafe URL
+ok 10 - unsafe URL
+  ---
+  duration_ms: 0.771712
+  type: 'test'
+  ...
+# Subtest: bad schema
+ok 11 - bad schema
+  ---
+  duration_ms: 0.427083
+  type: 'test'
+  ...
+# Subtest: valid schema
+ok 12 - valid schema
+  ---
+  duration_ms: 0.300863
+  type: 'test'
+  ...
+# Subtest: untrusted endpoint
+ok 13 - untrusted endpoint
+  ---
+  duration_ms: 0.249075
+  type: 'test'
+  ...
+# Subtest: credential endpoint
+ok 14 - credential endpoint
+  ---
+  duration_ms: 0.107241
+  type: 'test'
+  ...
+# Subtest: loopback
+ok 15 - loopback
+  ---
+  duration_ms: 0.130226
+  type: 'test'
+  ...
+# Subtest: retrieval ranked
+ok 16 - retrieval ranked
+  ---
+  duration_ms: 0.818764
+  type: 'test'
+  ...
+# Subtest: prompt separation
+ok 17 - prompt separation
+  ---
+  duration_ms: 0.387794
+  type: 'test'
+  ...
+# Subtest: protected no AI
+ok 18 - protected no AI
+  ---
+  duration_ms: 0.189496
+  type: 'test'
+  ...
+# Subtest: no context no AI
+ok 19 - no context no AI
+  ---
+  duration_ms: 0.100752
+  type: 'test'
+  ...
+# Subtest: retry malformed JSON
+ok 20 - retry malformed JSON
+  ---
+  duration_ms: 0.389336
+  type: 'test'
+  ...
+# Subtest: reject forged sources
+ok 21 - reject forged sources
+  ---
+  duration_ms: 0.269135
+  type: 'test'
+  ...
+# Subtest: budget
+ok 22 - budget
+  ---
+  duration_ms: 0.501796
+  type: 'test'
+  ...
+# Subtest: cancelled
+ok 23 - cancelled
+  ---
+  duration_ms: 0.126961
+  type: 'test'
+  ...
+# Subtest: provider failure visible
+ok 24 - provider failure visible
+  ---
+  duration_ms: 0.489287
+  type: 'test'
+  ...
+# Subtest: provider request shapes, mocked fetch
+ok 25 - provider request shapes, mocked fetch
+  ---
+  duration_ms: 26.355578
+  type: 'test'
+  ...
+# Subtest: provider HTTP error, mocked fetch
+ok 26 - provider HTTP error, mocked fetch
+  ---
+  duration_ms: 0.987117
+  type: 'test'
+  ...
+# Subtest: non-Latin exact facts do not collide
+ok 27 - non-Latin exact facts do not collide
+  ---
+  duration_ms: 0.729489
+  type: 'test'
+  ...
+# Subtest: exact rating positive
+ok 28 - exact rating positive
+  ---
+  duration_ms: 1.942175
+  type: 'test'
+  ...
+# Subtest: exact rating neutral
+ok 29 - exact rating neutral
+  ---
+  duration_ms: 0.45188
+  type: 'test'
+  ...
+# Subtest: exact rating critical
+ok 30 - exact rating critical
+  ---
+  duration_ms: 0.154933
+  type: 'test'
+  ...
+# Subtest: reversed order independent
+ok 31 - reversed order independent
+  ---
+  duration_ms: 0.203497
+  type: 'test'
+  ...
+# Subtest: strongly disagree not matched by agree substring
+ok 32 - strongly disagree not matched by agree substring
+  ---
+  duration_ms: 0.236265
+  type: 'test'
+  ...
+# Subtest: numeric ambiguous by default
+ok 33 - numeric ambiguous by default
+  ---
+  duration_ms: 0.173641
+  type: 'test'
+  ...
+# Subtest: confirmed numeric scale high
+ok 34 - confirmed numeric scale high
+  ---
+  duration_ms: 0.311189
+  type: 'test'
+  ...
+# Subtest: confirmed numeric scale low
+ok 35 - confirmed numeric scale low
+  ---
+  duration_ms: 0.147722
+  type: 'test'
+  ...
+# Subtest: negative wording remains manual
+ok 36 - negative wording remains manual
+  ---
+  duration_ms: 0.470769
+  type: 'test'
+  ...
+# Subtest: no midpoint no neutral choice
+ok 37 - no midpoint no neutral choice
+  ---
+  duration_ms: 0.467745
+  type: 'test'
+  ...
+# Subtest: ambiguous optima not guessed
+ok 38 - ambiguous optima not guessed
+  ---
+  duration_ms: 0.222185
+  type: 'test'
+  ...
+# Subtest: duplicate rating scores not guessed
+ok 39 - duplicate rating scores not guessed
+  ---
+  duration_ms: 0.145189
+  type: 'test'
+  ...
+# Subtest: non ERP, occupied and review fields untouched
+ok 40 - non ERP, occupied and review fields untouched
+  ---
+  duration_ms: 0.150006
+  type: 'test'
+  ...
+# Subtest: comment not invented and minimum words enforced
+ok 41 - comment not invented and minimum words enforced
+  ---
+  duration_ms: 0.459442
+  type: 'test'
+  ...
+# Subtest: comment maximum chars enforced
+ok 42 - comment maximum chars enforced
+  ---
+  duration_ms: 0.130577
+  type: 'test'
+  ...
+# Subtest: Firefox uses event-page background, desktop min version, optional transmission
+ok 43 - Firefox uses event-page background, desktop min version, optional transmission
+  ---
+  duration_ms: 1.914303
+  type: 'test'
+  ...
+# Subtest: Firefox platform can start without Chromium storage access method
+ok 44 - Firefox platform can start without Chromium storage access method
+  ---
+  duration_ms: 0.204658
+  type: 'test'
+  ...
+# Subtest: revoked data consent fails closed
+ok 45 - revoked data consent fails closed
+  ---
+  duration_ms: 0.618481
+  type: 'test'
+  ...
+# Subtest: dispatcher denies page scripts and arbitrary extension URLs
+ok 46 - dispatcher denies page scripts and arbitrary extension URLs
+  ---
+  duration_ms: 0.681386
+  type: 'test'
+  ...
+# Subtest: Firefox dispatcher Promise scan returns frame-specific results
+ok 47 - Firefox dispatcher Promise scan returns frame-specific results
+  ---
+  duration_ms: 0.503889
+  type: 'test'
+  ...
+# Subtest: restricted page fails
+ok 48 - restricted page fails
+  ---
+  duration_ms: 0.246762
+  type: 'test'
+  ...
+# Subtest: oversized and malformed fill rejected
+ok 49 - oversized and malformed fill rejected
+  ---
+  duration_ms: 0.469607
+  type: 'test'
+  ...
+# Subtest: valid fill routes only to requested frame
+ok 50 - valid fill routes only to requested frame
+  ---
+  duration_ms: 0.287092
+  type: 'test'
+  ...
+# Subtest: support link is explicit, isolated and present in both views
+ok 51 - support link is explicit, isolated and present in both views
+  ---
+  duration_ms: 0.698422
+  type: 'test'
+  ...
+# Subtest: local choice and multi-choice match labels not arbitrary IDs
+ok 52 - local choice and multi-choice match labels not arbitrary IDs
+  ---
+  duration_ms: 3.580302
+  type: 'test'
+  ...
+# Subtest: Grok provider uses xAI host and bearer key
+ok 53 - Grok provider uses xAI host and bearer key
+  ---
+  duration_ms: 20.808513
+  type: 'test'
+  ...
+# Subtest: Gemini discovery filters non-generative models and removes prefix
+ok 54 - Gemini discovery filters non-generative models and removes prefix
+  ---
+  duration_ms: 0.698362
+  type: 'test'
+  ...
+# Subtest: welcome only first install, local links and support
+ok 55 - welcome only first install, local links and support
+  ---
+  duration_ms: 0.544921
+  type: 'test'
+  ...
+1..55
+# tests 55
+# suites 0
+# pass 55
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 172.841579
