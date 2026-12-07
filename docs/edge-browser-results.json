@@ -1,0 +1,106 @@
+[
+  {
+    "test": "hidden inputs excluded",
+    "pass": true
+  },
+  {
+    "test": "readonly reported",
+    "pass": true
+  },
+  {
+    "test": "OTP excluded",
+    "pass": true
+  },
+  {
+    "test": "custom dropdown reported",
+    "pass": true
+  },
+  {
+    "test": "duplicate labels independent",
+    "pass": true
+  },
+  {
+    "test": "Unicode label survives",
+    "pass": true
+  },
+  {
+    "test": "first write",
+    "pass": true
+  },
+  {
+    "test": "repeat overwrite",
+    "pass": true
+  },
+  {
+    "test": "repeat undo returns original",
+    "pass": true
+  },
+  {
+    "test": "user edit preserved",
+    "pass": true
+  },
+  {
+    "test": "native pattern invalid rolls back",
+    "pass": true
+  },
+  {
+    "test": "native pattern valid",
+    "pass": true
+  },
+  {
+    "test": "native numeric invalid",
+    "pass": true
+  },
+  {
+    "test": "native numeric valid",
+    "pass": true
+  },
+  {
+    "test": "date valid",
+    "pass": true
+  },
+  {
+    "test": "time valid",
+    "pass": true
+  },
+  {
+    "test": "multiselect",
+    "pass": true
+  },
+  {
+    "test": "rich text",
+    "pass": true
+  },
+  {
+    "test": "ordinary checkbox group fills without extra approval",
+    "pass": true
+  },
+  {
+    "test": "checkbox group selection verified",
+    "pass": true
+  },
+  {
+    "test": "ARIA radio",
+    "pass": true
+  },
+  {
+    "test": "DOM replacement not reported verified",
+    "pass": true
+  },
+  {
+    "test": "normalized value not reported verified",
+    "pass": true
+  },
+  {
+    "test": "no automatic submissions",
+    "pass": true
+  },
+  {
+    "test": "floating panel created",
+    "pass": true
+  },
+  {
+    "test": "no duplicate panel",
+    "pass": true
+  }
+]

@@ -1,0 +1,230 @@
+
+> formpilot@0.2.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: exact fact local
+ok 1 - exact fact local
+  ---
+  duration_ms: 3.070841
+  type: 'test'
+  ...
+# Subtest: review blocks exact fact
+ok 2 - review blocks exact fact
+  ---
+  duration_ms: 0.23467
+  type: 'test'
+  ...
+# Subtest: max length
+ok 3 - max length
+  ---
+  duration_ms: 0.155715
+  type: 'test'
+  ...
+# Subtest: numeric bounds
+ok 4 - numeric bounds
+  ---
+  duration_ms: 0.104769
+  type: 'test'
+  ...
+# Subtest: numeric step
+ok 5 - numeric step
+  ---
+  duration_ms: 0.451263
+  type: 'test'
+  ...
+# Subtest: option IDs only
+ok 6 - option IDs only
+  ---
+  duration_ms: 0.461604
+  type: 'test'
+  ...
+# Subtest: multiple options
+ok 7 - multiple options
+  ---
+  duration_ms: 0.134654
+  type: 'test'
+  ...
+# Subtest: no duplicate options
+ok 8 - no duplicate options
+  ---
+  duration_ms: 0.12201
+  type: 'test'
+  ...
+# Subtest: bad email
+ok 9 - bad email
+  ---
+  duration_ms: 0.44339
+  type: 'test'
+  ...
+# Subtest: unsafe URL
+ok 10 - unsafe URL
+  ---
+  duration_ms: 0.446337
+  type: 'test'
+  ...
+# Subtest: bad schema
+ok 11 - bad schema
+  ---
+  duration_ms: 0.457198
+  type: 'test'
+  ...
+# Subtest: valid schema
+ok 12 - valid schema
+  ---
+  duration_ms: 0.29589
+  type: 'test'
+  ...
+# Subtest: untrusted endpoint
+ok 13 - untrusted endpoint
+  ---
+  duration_ms: 0.578095
+  type: 'test'
+  ...
+# Subtest: credential endpoint
+ok 14 - credential endpoint
+  ---
+  duration_ms: 0.53757
+  type: 'test'
+  ...
+# Subtest: loopback
+ok 15 - loopback
+  ---
+  duration_ms: 0.111589
+  type: 'test'
+  ...
+# Subtest: retrieval ranked
+ok 16 - retrieval ranked
+  ---
+  duration_ms: 2.01926
+  type: 'test'
+  ...
+# Subtest: prompt separation
+ok 17 - prompt separation
+  ---
+  duration_ms: 2.359608
+  type: 'test'
+  ...
+# Subtest: protected no AI
+ok 18 - protected no AI
+  ---
+  duration_ms: 0.296247
+  type: 'test'
+  ...
+# Subtest: no context no AI
+ok 19 - no context no AI
+  ---
+  duration_ms: 0.116087
+  type: 'test'
+  ...
+# Subtest: retry malformed JSON
+ok 20 - retry malformed JSON
+  ---
+  duration_ms: 0.406038
+  type: 'test'
+  ...
+# Subtest: reject forged sources
+ok 21 - reject forged sources
+  ---
+  duration_ms: 0.700781
+  type: 'test'
+  ...
+# Subtest: budget
+ok 22 - budget
+  ---
+  duration_ms: 0.908593
+  type: 'test'
+  ...
+# Subtest: cancelled
+ok 23 - cancelled
+  ---
+  duration_ms: 0.291263
+  type: 'test'
+  ...
+# Subtest: provider failure visible
+ok 24 - provider failure visible
+  ---
+  duration_ms: 0.537328
+  type: 'test'
+  ...
+# Subtest: provider request shapes, mocked fetch
+ok 25 - provider request shapes, mocked fetch
+  ---
+  duration_ms: 26.843162
+  type: 'test'
+  ...
+# Subtest: provider HTTP error, mocked fetch
+ok 26 - provider HTTP error, mocked fetch
+  ---
+  duration_ms: 1.184646
+  type: 'test'
+  ...
+# Subtest: non-Latin exact facts do not collide
+ok 27 - non-Latin exact facts do not collide
+  ---
+  duration_ms: 0.705948
+  type: 'test'
+  ...
+# Subtest: Firefox uses event-page background, desktop min version, optional transmission
+ok 28 - Firefox uses event-page background, desktop min version, optional transmission
+  ---
+  duration_ms: 1.862944
+  type: 'test'
+  ...
+# Subtest: Firefox platform can start without Chromium storage access method
+ok 29 - Firefox platform can start without Chromium storage access method
+  ---
+  duration_ms: 0.339299
+  type: 'test'
+  ...
+# Subtest: revoked data consent fails closed
+ok 30 - revoked data consent fails closed
+  ---
+  duration_ms: 0.64679
+  type: 'test'
+  ...
+# Subtest: dispatcher denies page scripts and arbitrary extension URLs
+ok 31 - dispatcher denies page scripts and arbitrary extension URLs
+  ---
+  duration_ms: 0.467926
+  type: 'test'
+  ...
+# Subtest: Firefox dispatcher Promise scan returns frame-specific results
+ok 32 - Firefox dispatcher Promise scan returns frame-specific results
+  ---
+  duration_ms: 0.751858
+  type: 'test'
+  ...
+# Subtest: restricted page fails
+ok 33 - restricted page fails
+  ---
+  duration_ms: 0.636684
+  type: 'test'
+  ...
+# Subtest: oversized and malformed fill rejected
+ok 34 - oversized and malformed fill rejected
+  ---
+  duration_ms: 0.506878
+  type: 'test'
+  ...
+# Subtest: valid fill routes only to requested frame
+ok 35 - valid fill routes only to requested frame
+  ---
+  duration_ms: 0.375441
+  type: 'test'
+  ...
+# Subtest: support link is explicit, isolated and present in both views
+ok 36 - support link is explicit, isolated and present in both views
+  ---
+  duration_ms: 0.698035
+  type: 'test'
+  ...
+1..36
+# tests 36
+# suites 0
+# pass 36
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 138.389032
