@@ -1,0 +1,32 @@
+1 [ 'Form detected', '1 field available' ] 160
+[ 'Form filled', '1 of 1 filled · Ready to review' ] 725
+10 [ 'Form detected', '10 fields available' ] 110
+[ 'Form filled', '10 of 10 filled · Ready to review' ] 652
+50 [ 'Form detected', '50 fields available' ] 80
+[ 'Form filled', '50 of 50 filled · Ready to review' ] 640
+100 [ 'Form detected', '100 fields available' ] 134
+[ 'Form filled', '100 of 100 filled · Ready to review' ] 776
+500 [ 'Form detected', '500 fields available' ] 409
+[ 'Form filled', '500 of 500 filled · Ready to review' ] 3553
+internship [ 'Form detected', '5 fields available' ] 107
+[ 'Partly filled', '3 of 5 filled · Check remaining fields' ] 647
+survey [ 'Form detected', '5 fields available' ] 69
+[ 'Form filled', '5 of 5 filled · Ready to review' ] 646
+conditional [ 'Form detected', '2 fields available' ] 77
+[ 'Form filled', '3 of 3 filled · Ready to review' ] 897
+frame [ '1 field available', 'Personalize answers' ] 116
+[ '1 of 1 filled · Ready to review', 'Personalize answers' ] 527
+erp [ 'Form detected', '4 fields available' ] 222
+[ 'Form filled', '4 of 4 filled · Ready to review' ] 720
+frameworks [ 'Form detected', '4 fields available' ] 447
+[ 'Form filled', '4 of 4 filled · Ready to review' ] 790
+scholarship [ 'Form detected', '4 fields available' ] 71
+[ 'Partly filled', '3 of 4 filled · Check remaining fields' ] 643
+hackathon [ 'Form detected', '2 fields available' ] 114
+[ 'Form filled', '2 of 2 filled · Ready to review' ] 631
+onboarding [ 'Form detected', '4 fields available' ] 95
+[ 'Form filled', '4 of 4 filled · Ready to review' ] 638
+contact [ 'Form detected', '1 field available' ] 166
+[ 'Form filled', '1 of 1 filled · Ready to review' ] 897
+registration [ 'Form detected', '1 field available' ] 61
+[ 'Form filled', '1 of 1 filled · Ready to review' ] 634

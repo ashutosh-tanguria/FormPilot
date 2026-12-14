@@ -1,0 +1,861 @@
+OK   chrome-edge/manifest.json: 1.1.0 (want 1.1.0)
+OK   firefox/src/manifest.json: 1.1.0 (want 1.1.0)
+OK   firefox/package.json: 1.1.0 (want 1.1.0)
+OK   framework/package.json: 1.1.0 (want 1.1.0)
+OK   parity: 22 shared files identical in chrome-edge/ and firefox/src/
+TAP version 13
+# Subtest: exact fact local
+ok 1 - exact fact local
+  ---
+  duration_ms: 5.624781
+  type: 'test'
+  ...
+# Subtest: review blocks exact fact
+ok 2 - review blocks exact fact
+  ---
+  duration_ms: 0.433165
+  type: 'test'
+  ...
+# Subtest: max length
+ok 3 - max length
+  ---
+  duration_ms: 0.300578
+  type: 'test'
+  ...
+# Subtest: numeric bounds
+ok 4 - numeric bounds
+  ---
+  duration_ms: 0.22717
+  type: 'test'
+  ...
+# Subtest: numeric step
+ok 5 - numeric step
+  ---
+  duration_ms: 0.231314
+  type: 'test'
+  ...
+# Subtest: option IDs only
+ok 6 - option IDs only
+  ---
+  duration_ms: 0.212734
+  type: 'test'
+  ...
+# Subtest: multiple options
+ok 7 - multiple options
+  ---
+  duration_ms: 0.207786
+  type: 'test'
+  ...
+# Subtest: no duplicate options
+ok 8 - no duplicate options
+  ---
+  duration_ms: 0.222033
+  type: 'test'
+  ...
+# Subtest: bad email
+ok 9 - bad email
+  ---
+  duration_ms: 0.683686
+  type: 'test'
+  ...
+# Subtest: unsafe URL
+ok 10 - unsafe URL
+  ---
+  duration_ms: 0.719073
+  type: 'test'
+  ...
+# Subtest: bad schema
+ok 11 - bad schema
+  ---
+  duration_ms: 0.710775
+  type: 'test'
+  ...
+# Subtest: valid schema
+ok 12 - valid schema
+  ---
+  duration_ms: 0.287422
+  type: 'test'
+  ...
+# Subtest: untrusted endpoint
+ok 13 - untrusted endpoint
+  ---
+  duration_ms: 0.348817
+  type: 'test'
+  ...
+# Subtest: credential endpoint
+ok 14 - credential endpoint
+  ---
+  duration_ms: 0.178366
+  type: 'test'
+  ...
+# Subtest: loopback
+ok 15 - loopback
+  ---
+  duration_ms: 0.185704
+  type: 'test'
+  ...
+# Subtest: retrieval ranked
+ok 16 - retrieval ranked
+  ---
+  duration_ms: 1.472431
+  type: 'test'
+  ...
+# Subtest: prompt separation
+ok 17 - prompt separation
+  ---
+  duration_ms: 0.610163
+  type: 'test'
+  ...
+# Subtest: protected no AI
+ok 18 - protected no AI
+  ---
+  duration_ms: 0.350127
+  type: 'test'
+  ...
+# Subtest: no context no AI
+ok 19 - no context no AI
+  ---
+  duration_ms: 0.199113
+  type: 'test'
+  ...
+# Subtest: retry malformed JSON
+ok 20 - retry malformed JSON
+  ---
+  duration_ms: 0.729228
+  type: 'test'
+  ...
+# Subtest: reject forged sources
+ok 21 - reject forged sources
+  ---
+  duration_ms: 0.362834
+  type: 'test'
+  ...
+# Subtest: budget
+ok 22 - budget
+  ---
+  duration_ms: 1.102261
+  type: 'test'
+  ...
+# Subtest: cancelled
+ok 23 - cancelled
+  ---
+  duration_ms: 0.247473
+  type: 'test'
+  ...
+# Subtest: provider failure visible
+ok 24 - provider failure visible
+  ---
+  duration_ms: 1.042879
+  type: 'test'
+  ...
+# Subtest: provider request shapes, mocked fetch
+ok 25 - provider request shapes, mocked fetch
+  ---
+  duration_ms: 79.189418
+  type: 'test'
+  ...
+# Subtest: provider HTTP error, mocked fetch
+ok 26 - provider HTTP error, mocked fetch
+  ---
+  duration_ms: 1.571154
+  type: 'test'
+  ...
+# Subtest: non-Latin exact facts do not collide
+ok 27 - non-Latin exact facts do not collide
+  ---
+  duration_ms: 1.23343
+  type: 'test'
+  ...
+# Subtest: exact rating positive
+ok 28 - exact rating positive
+  ---
+  duration_ms: 5.181967
+  type: 'test'
+  ...
+# Subtest: exact rating neutral
+ok 29 - exact rating neutral
+  ---
+  duration_ms: 0.999971
+  type: 'test'
+  ...
+# Subtest: exact rating critical
+ok 30 - exact rating critical
+  ---
+  duration_ms: 0.259148
+  type: 'test'
+  ...
+# Subtest: reversed order independent
+ok 31 - reversed order independent
+  ---
+  duration_ms: 0.304957
+  type: 'test'
+  ...
+# Subtest: strongly disagree not matched by agree substring
+ok 32 - strongly disagree not matched by agree substring
+  ---
+  duration_ms: 0.360596
+  type: 'test'
+  ...
+# Subtest: numeric ambiguous by default
+ok 33 - numeric ambiguous by default
+  ---
+  duration_ms: 0.212061
+  type: 'test'
+  ...
+# Subtest: confirmed numeric scale high
+ok 34 - confirmed numeric scale high
+  ---
+  duration_ms: 0.591089
+  type: 'test'
+  ...
+# Subtest: confirmed numeric scale low
+ok 35 - confirmed numeric scale low
+  ---
+  duration_ms: 0.195036
+  type: 'test'
+  ...
+# Subtest: negative wording remains manual
+ok 36 - negative wording remains manual
+  ---
+  duration_ms: 0.624788
+  type: 'test'
+  ...
+# Subtest: no midpoint no neutral choice
+ok 37 - no midpoint no neutral choice
+  ---
+  duration_ms: 0.744312
+  type: 'test'
+  ...
+# Subtest: ambiguous optima not guessed
+ok 38 - ambiguous optima not guessed
+  ---
+  duration_ms: 0.28987
+  type: 'test'
+  ...
+# Subtest: duplicate rating scores not guessed
+ok 39 - duplicate rating scores not guessed
+  ---
+  duration_ms: 0.165799
+  type: 'test'
+  ...
+# Subtest: non ERP, occupied and review fields untouched
+ok 40 - non ERP, occupied and review fields untouched
+  ---
+  duration_ms: 0.186847
+  type: 'test'
+  ...
+# Subtest: comment not invented and minimum words enforced
+ok 41 - comment not invented and minimum words enforced
+  ---
+  duration_ms: 0.735905
+  type: 'test'
+  ...
+# Subtest: comment maximum chars enforced
+ok 42 - comment maximum chars enforced
+  ---
+  duration_ms: 0.151697
+  type: 'test'
+  ...
+# Subtest: Groq canonical base ignores stale saved origin
+ok 43 - Groq canonical base ignores stale saved origin
+  ---
+  duration_ms: 3.006396
+  type: 'test'
+  ...
+# Subtest: Groq model discovery uses OpenAI-compatible route
+ok 44 - Groq model discovery uses OpenAI-compatible route
+  ---
+  duration_ms: 63.786974
+  type: 'test'
+  ...
+# Subtest: Groq completion uses OpenAI-compatible route
+ok 45 - Groq completion uses OpenAI-compatible route
+  ---
+  duration_ms: 0.9384
+  type: 'test'
+  ...
+# Subtest: Firefox uses event-page background, desktop min version, optional transmission
+ok 46 - Firefox uses event-page background, desktop min version, optional transmission
+  ---
+  duration_ms: 4.333083
+  type: 'test'
+  ...
+# Subtest: Firefox platform can start without Chromium storage access method
+ok 47 - Firefox platform can start without Chromium storage access method
+  ---
+  duration_ms: 0.345237
+  type: 'test'
+  ...
+# Subtest: revoked data consent fails closed
+ok 48 - revoked data consent fails closed
+  ---
+  duration_ms: 0.895721
+  type: 'test'
+  ...
+# Subtest: dispatcher denies page scripts and arbitrary extension URLs
+ok 49 - dispatcher denies page scripts and arbitrary extension URLs
+  ---
+  duration_ms: 0.437099
+  type: 'test'
+  ...
+# Subtest: Firefox dispatcher Promise scan returns frame-specific results
+ok 50 - Firefox dispatcher Promise scan returns frame-specific results
+  ---
+  duration_ms: 1.480462
+  type: 'test'
+  ...
+# Subtest: restricted page fails
+ok 51 - restricted page fails
+  ---
+  duration_ms: 0.462535
+  type: 'test'
+  ...
+# Subtest: oversized and malformed fill rejected
+ok 52 - oversized and malformed fill rejected
+  ---
+  duration_ms: 0.790829
+  type: 'test'
+  ...
+# Subtest: valid undo routes only to requested frame
+ok 53 - valid undo routes only to requested frame
+  ---
+  duration_ms: 0.320101
+  type: 'test'
+  ...
+# Subtest: Known answer • Name
+ok 54 - Known answer • Name
+  ---
+  duration_ms: 4.285938
+  type: 'test'
+  ...
+# Subtest: Known answer • Candidate name
+ok 55 - Known answer • Candidate name
+  ---
+  duration_ms: 0.52575
+  type: 'test'
+  ...
+# Subtest: Known answer • नाम
+ok 56 - Known answer • नाम
+  ---
+  duration_ms: 0.472581
+  type: 'test'
+  ...
+# Subtest: Known answer • Full legal name
+ok 57 - Known answer • Full legal name
+  ---
+  duration_ms: 0.164743
+  type: 'test'
+  ...
+# Subtest: Known answer • Name of student
+ok 58 - Known answer • Name of student
+  ---
+  duration_ms: 0.315468
+  type: 'test'
+  ...
+# Subtest: Known answer • Applicant name
+ok 59 - Known answer • Applicant name
+  ---
+  duration_ms: 0.149945
+  type: 'test'
+  ...
+# Subtest: Known answer • Your name
+ok 60 - Known answer • Your name
+  ---
+  duration_ms: 2.478188
+  type: 'test'
+  ...
+# Subtest: Known answer • Student name
+ok 61 - Known answer • Student name
+  ---
+  duration_ms: 0.141205
+  type: 'test'
+  ...
+# Subtest: Known answer • पूरा नाम
+ok 62 - Known answer • पूरा नाम
+  ---
+  duration_ms: 0.506188
+  type: 'test'
+  ...
+# Subtest: Known answer • Email
+ok 63 - Known answer • Email
+  ---
+  duration_ms: 0.497067
+  type: 'test'
+  ...
+# Subtest: Known answer • Email address
+ok 64 - Known answer • Email address
+  ---
+  duration_ms: 0.234587
+  type: 'test'
+  ...
+# Subtest: Known answer • ईमेल
+ok 65 - Known answer • ईमेल
+  ---
+  duration_ms: 0.083793
+  type: 'test'
+  ...
+# Subtest: Known answer • Email ID
+ok 66 - Known answer • Email ID
+  ---
+  duration_ms: 0.061393
+  type: 'test'
+  ...
+# Subtest: Known answer • Personal email address
+ok 67 - Known answer • Personal email address
+  ---
+  duration_ms: 0.068245
+  type: 'test'
+  ...
+# Subtest: Known answer • Business email
+ok 68 - Known answer • Business email
+  ---
+  duration_ms: 0.057099
+  type: 'test'
+  ...
+# Subtest: Known answer • Work email
+ok 69 - Known answer • Work email
+  ---
+  duration_ms: 0.053944
+  type: 'test'
+  ...
+# Subtest: Known answer • Institutional email
+ok 70 - Known answer • Institutional email
+  ---
+  duration_ms: 0.054555
+  type: 'test'
+  ...
+# Subtest: Known answer • College email
+ok 71 - Known answer • College email
+  ---
+  duration_ms: 0.068625
+  type: 'test'
+  ...
+# Subtest: Known answer • Student email
+ok 72 - Known answer • Student email
+  ---
+  duration_ms: 0.059442
+  type: 'test'
+  ...
+# Subtest: Known answer • Mobile
+ok 73 - Known answer • Mobile
+  ---
+  duration_ms: 0.060867
+  type: 'test'
+  ...
+# Subtest: Known answer • Telephone
+ok 74 - Known answer • Telephone
+  ---
+  duration_ms: 0.0577
+  type: 'test'
+  ...
+# Subtest: Known answer • Phone number
+ok 75 - Known answer • Phone number
+  ---
+  duration_ms: 0.099653
+  type: 'test'
+  ...
+# Subtest: Known answer • Mobile number
+ok 76 - Known answer • Mobile number
+  ---
+  duration_ms: 0.071131
+  type: 'test'
+  ...
+# Subtest: Known answer • Contact number
+ok 77 - Known answer • Contact number
+  ---
+  duration_ms: 0.065815
+  type: 'test'
+  ...
+# Subtest: Known answer • Phone No.
+ok 78 - Known answer • Phone No.
+  ---
+  duration_ms: 0.059708
+  type: 'test'
+  ...
+# Subtest: Known answer • मोबाइल नंबर
+ok 79 - Known answer • मोबाइल नंबर
+  ---
+  duration_ms: 0.069861
+  type: 'test'
+  ...
+# Subtest: Known answer • College
+ok 80 - Known answer • College
+  ---
+  duration_ms: 0.060713
+  type: 'test'
+  ...
+# Subtest: Known answer • Institute name
+ok 81 - Known answer • Institute name
+  ---
+  duration_ms: 0.063906
+  type: 'test'
+  ...
+# Subtest: Known answer • Educational institution
+ok 82 - Known answer • Educational institution
+  ---
+  duration_ms: 0.068345
+  type: 'test'
+  ...
+# Subtest: Known answer • School name
+ok 83 - Known answer • School name
+  ---
+  duration_ms: 0.05752
+  type: 'test'
+  ...
+# Subtest: Known answer • University
+ok 84 - Known answer • University
+  ---
+  duration_ms: 0.059402
+  type: 'test'
+  ...
+# Subtest: Known answer • University name
+ok 85 - Known answer • University name
+  ---
+  duration_ms: 0.058689
+  type: 'test'
+  ...
+# Subtest: Known answer • City
+ok 86 - Known answer • City
+  ---
+  duration_ms: 0.084634
+  type: 'test'
+  ...
+# Subtest: Known answer • शहर
+ok 87 - Known answer • शहर
+  ---
+  duration_ms: 0.110567
+  type: 'test'
+  ...
+# Subtest: Known answer • State
+ok 88 - Known answer • State
+  ---
+  duration_ms: 0.066293
+  type: 'test'
+  ...
+# Subtest: Known answer • Province
+ok 89 - Known answer • Province
+  ---
+  duration_ms: 0.06976
+  type: 'test'
+  ...
+# Subtest: Known answer • Country
+ok 90 - Known answer • Country
+  ---
+  duration_ms: 0.063141
+  type: 'test'
+  ...
+# Subtest: Known answer • देश
+ok 91 - Known answer • देश
+  ---
+  duration_ms: 0.06196
+  type: 'test'
+  ...
+# Subtest: Known answer • Zip code
+ok 92 - Known answer • Zip code
+  ---
+  duration_ms: 0.060146
+  type: 'test'
+  ...
+# Subtest: Known answer • PIN code
+ok 93 - Known answer • PIN code
+  ---
+  duration_ms: 0.057302
+  type: 'test'
+  ...
+# Subtest: Known answer • Company
+ok 94 - Known answer • Company
+  ---
+  duration_ms: 0.059343
+  type: 'test'
+  ...
+# Subtest: Known answer • Employer
+ok 95 - Known answer • Employer
+  ---
+  duration_ms: 0.067792
+  type: 'test'
+  ...
+# Subtest: Known answer • Passing year
+ok 96 - Known answer • Passing year
+  ---
+  duration_ms: 0.060762
+  type: 'test'
+  ...
+# Subtest: Known answer • Year of graduation
+ok 97 - Known answer • Year of graduation
+  ---
+  duration_ms: 0.130034
+  type: 'test'
+  ...
+# Subtest: Known answer • Year of joining
+ok 98 - Known answer • Year of joining
+  ---
+  duration_ms: 0.108029
+  type: 'test'
+  ...
+# Subtest: Known answer • Admission year
+ok 99 - Known answer • Admission year
+  ---
+  duration_ms: 0.103228
+  type: 'test'
+  ...
+# Subtest: Known answer • Technical skills
+ok 100 - Known answer • Technical skills
+  ---
+  duration_ms: 0.102329
+  type: 'test'
+  ...
+# Subtest: Known answer • Skills
+ok 101 - Known answer • Skills
+  ---
+  duration_ms: 0.097115
+  type: 'test'
+  ...
+# Subtest: unavailable, occupied and protected
+ok 102 - unavailable, occupied and protected
+  ---
+  duration_ms: 0.435367
+  type: 'test'
+  ...
+# Subtest: name, date, URL and custom aliases
+ok 103 - name, date, URL and custom aliases
+  ---
+  duration_ms: 0.439273
+  type: 'test'
+  ...
+# Subtest: batch deduplication and minimization
+ok 104 - batch deduplication and minimization
+  ---
+  duration_ms: 1.34355
+  type: 'test'
+  ...
+# Subtest: reject malformed, empty, duplicate, fabricated numbers and links
+ok 105 - reject malformed, empty, duplicate, fabricated numbers and links
+  ---
+  duration_ms: 1.470753
+  type: 'test'
+  ...
+# Subtest: provider fails closed 401
+ok 106 - provider fails closed 401
+  ---
+  duration_ms: 51.545456
+  type: 'test'
+  ...
+# Subtest: provider fails closed 403
+ok 107 - provider fails closed 403
+  ---
+  duration_ms: 0.487726
+  type: 'test'
+  ...
+# Subtest: provider fails closed 404
+ok 108 - provider fails closed 404
+  ---
+  duration_ms: 0.430901
+  type: 'test'
+  ...
+# Subtest: provider fails closed 429
+ok 109 - provider fails closed 429
+  ---
+  duration_ms: 0.366678
+  type: 'test'
+  ...
+# Subtest: provider fails closed 503
+ok 110 - provider fails closed 503
+  ---
+  duration_ms: 0.426407
+  type: 'test'
+  ...
+# Subtest: provider fails closed timeout
+ok 111 - provider fails closed timeout
+  ---
+  duration_ms: 0.434264
+  type: 'test'
+  ...
+# Subtest: partial response scoped to matching questions
+ok 112 - partial response scoped to matching questions
+  ---
+  duration_ms: 1.932334
+  type: 'test'
+  ...
+# Subtest: direct action and optional settings replace install workflow
+ok 113 - direct action and optional settings replace install workflow
+  ---
+  duration_ms: 0.904083
+  type: 'test'
+  ...
+# Subtest: positive and negative ERP choices require saved preferences
+ok 114 - positive and negative ERP choices require saved preferences
+  ---
+  duration_ms: 1.944366
+  type: 'test'
+  ...
+# Subtest: English and Hindi writing prompts
+ok 115 - English and Hindi writing prompts
+  ---
+  duration_ms: 6.577209
+  type: 'test'
+  ...
+# Subtest: 5 distinct questions have a complete bounded schedule
+ok 116 - 5 distinct questions have a complete bounded schedule
+  ---
+  duration_ms: 1.577554
+  type: 'test'
+  ...
+# Subtest: 15 distinct questions have a complete bounded schedule
+ok 117 - 15 distinct questions have a complete bounded schedule
+  ---
+  duration_ms: 0.819654
+  type: 'test'
+  ...
+# Subtest: 30 distinct questions have a complete bounded schedule
+ok 118 - 30 distinct questions have a complete bounded schedule
+  ---
+  duration_ms: 3.301681
+  type: 'test'
+  ...
+# Subtest: 50 distinct questions have a complete bounded schedule
+ok 119 - 50 distinct questions have a complete bounded schedule
+  ---
+  duration_ms: 6.945154
+  type: 'test'
+  ...
+# Subtest: context ranking filters malicious text, private data and boilerplate
+ok 120 - context ranking filters malicious text, private data and boilerplate
+  ---
+  duration_ms: 2.061868
+  type: 'test'
+  ...
+# Subtest: no invention for generic, video or unsupported personal failures
+ok 121 - no invention for generic, video or unsupported personal failures
+  ---
+  duration_ms: 0.387587
+  type: 'test'
+  ...
+# Subtest: word limits and ungrounded tools, numbers, commands, IDs rejected
+ok 122 - word limits and ungrounded tools, numbers, commands, IDs rejected
+  ---
+  duration_ms: 2.582385
+  type: 'test'
+  ...
+# Subtest: semantic aliases preserve distinctions
+ok 123 - semantic aliases preserve distinctions
+  ---
+  duration_ms: 3.36346
+  type: 'test'
+  ...
+# Subtest: OpenRouter isolates site context and validates responses
+ok 124 - OpenRouter isolates site context and validates responses
+  ---
+  duration_ms: 82.193547
+  type: 'test'
+  ...
+# Subtest: OpenRouter fails closed on provider errors and revoked consent
+ok 125 - OpenRouter fails closed on provider errors and revoked consent
+  ---
+  duration_ms: 5.041912
+  type: 'test'
+  ...
+# Subtest: Groq isolates site context and validates responses
+ok 126 - Groq isolates site context and validates responses
+  ---
+  duration_ms: 1.537773
+  type: 'test'
+  ...
+# Subtest: Groq fails closed on provider errors and revoked consent
+ok 127 - Groq fails closed on provider errors and revoked consent
+  ---
+  duration_ms: 4.177276
+  type: 'test'
+  ...
+# Subtest: Gemini isolates site context and validates responses
+ok 128 - Gemini isolates site context and validates responses
+  ---
+  duration_ms: 2.395032
+  type: 'test'
+  ...
+# Subtest: Gemini fails closed on provider errors and revoked consent
+ok 129 - Gemini fails closed on provider errors and revoked consent
+  ---
+  duration_ms: 1.659703
+  type: 'test'
+  ...
+# Subtest: OpenAI isolates site context and validates responses
+ok 130 - OpenAI isolates site context and validates responses
+  ---
+  duration_ms: 2.66162
+  type: 'test'
+  ...
+# Subtest: OpenAI fails closed on provider errors and revoked consent
+ok 131 - OpenAI fails closed on provider errors and revoked consent
+  ---
+  duration_ms: 2.025604
+  type: 'test'
+  ...
+# Subtest: Grok isolates site context and validates responses
+ok 132 - Grok isolates site context and validates responses
+  ---
+  duration_ms: 1.150795
+  type: 'test'
+  ...
+# Subtest: Grok fails closed on provider errors and revoked consent
+ok 133 - Grok fails closed on provider errors and revoked consent
+  ---
+  duration_ms: 1.440469
+  type: 'test'
+  ...
+# Subtest: Custom isolates site context and validates responses
+ok 134 - Custom isolates site context and validates responses
+  ---
+  duration_ms: 0.916802
+  type: 'test'
+  ...
+# Subtest: Custom fails closed on provider errors and revoked consent
+ok 135 - Custom fails closed on provider errors and revoked consent
+  ---
+  duration_ms: 2.68991
+  type: 'test'
+  ...
+# Subtest: Ollama isolates site context and validates responses
+ok 136 - Ollama isolates site context and validates responses
+  ---
+  duration_ms: 3.263547
+  type: 'test'
+  ...
+# Subtest: Ollama fails closed on provider errors and revoked consent
+ok 137 - Ollama fails closed on provider errors and revoked consent
+  ---
+  duration_ms: 1.870006
+  type: 'test'
+  ...
+# Subtest: local choice and multi-choice match labels not arbitrary IDs
+ok 138 - local choice and multi-choice match labels not arbitrary IDs
+  ---
+  duration_ms: 5.437544
+  type: 'test'
+  ...
+# Subtest: Grok provider uses xAI host and bearer key
+ok 139 - Grok provider uses xAI host and bearer key
+  ---
+  duration_ms: 49.395677
+  type: 'test'
+  ...
+# Subtest: Gemini discovery filters non-generative models and removes prefix
+ok 140 - Gemini discovery filters non-generative models and removes prefix
+  ---
+  duration_ms: 0.888636
+  type: 'test'
+  ...
+1..140
+# tests 140
+# suites 0
+# pass 140
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 812.06022
+Packaged /home/ashutosh-tanguria/Projects/FormPilot-main/releases/1.1.0/FormPilot-Chromium-1.1.0.zip with 23 files
+Packaged /home/ashutosh-tanguria/Projects/FormPilot-main/releases/1.1.0/FormPilot-Edge-1.1.0.zip with 23 files
+Packaged /home/ashutosh-tanguria/Projects/FormPilot-main/releases/1.1.0/FormPilot-Firefox-1.1.0.zip with 23 files
+Packaged /home/ashutosh-tanguria/Projects/FormPilot-main/releases/1.1.0/FormPilot-CrossBrowser-Source-1.1.0.zip with 145 files
+
+Release files in /home/ashutosh-tanguria/Projects/FormPilot-main/releases/1.1.0
