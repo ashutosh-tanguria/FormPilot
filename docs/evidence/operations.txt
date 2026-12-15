@@ -1,0 +1,18 @@
+off [ '1 of 2 filled · AI unavailable', [ 'deny' ], 'Test Name', 0 ]
+fallback [
+  '2 of 2 filled · Ready to review',
+  [ 'deny', 'backup' ],
+  'Test Name',
+  1
+]
+long [
+  '51 of 51 filled · Ready to review',
+  [
+    'ok', 'ok', 'ok',
+    'ok', 'ok', 'ok',
+    'ok', 'ok', 'ok'
+  ],
+  'Test Name',
+  50
+]
+ERP rows, ms, heap bytes [ '500 of 500 filled · Ready to review', 500, 18612, 4510628 ]

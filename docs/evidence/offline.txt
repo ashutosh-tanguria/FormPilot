@@ -1,0 +1,54 @@
+google {
+  detected: 24,
+  eligible: 17,
+  attempted: 3,
+  verified: 3,
+  undone: 3,
+  uploads: 0,
+  labels: [
+    'Email *',       'Preferences 3',
+    'Preferences 3', 'Preferences 3',
+    'Rating',        'Description',
+    'Eating',        'Exercise',
+    'Reading',       'Preferences 4',
+    'Preferences 4', 'Preferences 4',
+    'Name',          'Eating',
+    'Exercise',      'Reading',
+    'DOB'
+  ],
+  statuses: [ 'filled', 'filled', 'filled' ]
+}
+indux {
+  detected: 17,
+  eligible: 16,
+  attempted: 12,
+  verified: 12,
+  undone: 12,
+  uploads: 1,
+  labels: [
+    'Full Name *',
+    'Email Address *',
+    'Phone Number *',
+    'Experience *',
+    'Notice Period',
+    'Expected CTC',
+    'Key Skills * (comma-separated)',
+    'Preferred Work Location',
+    'Portfolio URL',
+    'LinkedIn Profile',
+    'GitHub Profile',
+    'Cover Letter / Intro',
+    'Custom Question 1 *',
+    'Custom Question 2',
+    'Custom Question 3',
+    'Custom Question 4'
+  ],
+  statuses: [
+    'filled', 'filled',
+    'filled', 'filled',
+    'filled', 'filled',
+    'filled', 'filled',
+    'filled', 'filled',
+    'filled', 'filled'
+  ]
+}

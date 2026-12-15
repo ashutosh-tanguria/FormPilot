@@ -1,0 +1,21 @@
+ 11
+[
+  'FormPilot\n' +
+    'httpbin.org\n' +
+    'Form detected\n' +
+    '\n' +
+    '7 fields available\n' +
+    '\n' +
+    '✦　Fill Form\n' +
+    'Local autofill',
+  69
+]
+FormPilot
+httpbin.org
+Partly filled
+
+3 of 7 filled · Check remaining fields
+
+✦　Fill Form
+Local autofill
+Undo [ 'custname', 'custtel', 'custemail' ]

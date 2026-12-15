@@ -1,0 +1,22 @@
+admission [ 'Form detected', '4 fields available' ] 111
+[ 'Partly filled', '3 of 4 filled · Check remaining fields' ] 666
+step1 [ 'Form detected', '1 field available' ] 70
+[ 'Form filled', '1 of 1 filled · Ready to review' ] 650
+step2 [ 'Form detected', '2 fields available' ] 66
+[ 'Form filled', '2 of 2 filled · Ready to review' ] 642
+accessible-list [ 'Form detected', '1 field available' ] 110
+[ 'Form filled', '1 of 1 filled · Ready to review' ] 515
+Legacy data migrated
+cv.pdf parsed
+cv.docx parsed
+cv.json parsed
+cv.md parsed
+cv.txt parsed
+Connected 1
+mock-ai [ 'Form detected', '3 fields available' ] 63
+[ 'Form filled', '3 of 3 filled · Ready to review' ] 885
+SentLogix: seven local, three abstentions, hidden preserved, manual upload
+Indux: standard vs contextual, popup reopened, AI follow-up [ 951, 1448 ]
+cancel preserved
+navigate preserved
+edit preserved
