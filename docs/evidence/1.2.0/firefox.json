@@ -1,0 +1,19 @@
+{
+  "version": "162.0",
+  "site": "sanitized Nexory fixture",
+  "originalBytesMatched": true,
+  "result": [
+    "gen-ai-intern",
+    "Gen AI Intern",
+    "",
+    "Asha Example",
+    "asha@example.org",
+    "+12025550128",
+    "https://github.com/example",
+    "https://www.linkedin.com/in/example",
+    1,
+    "",
+    false,
+    ""
+  ]
+}

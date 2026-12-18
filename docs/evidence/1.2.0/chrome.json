@@ -1,0 +1,34 @@
+{
+  "browser": "Chrome/159.0.8154.6",
+  "status": 200,
+  "result": {
+    "name": "Asha Example",
+    "email": true,
+    "phone": true,
+    "portfolio": "https://github.com/example",
+    "linkedin": true,
+    "resume": 3210,
+    "note": "I built a RAG search project and would like to apply that experience to retrieval work.",
+    "consent": true
+  },
+  "calls": [
+    {
+      "bytes": 1886,
+      "questions": 1,
+      "site": "internship",
+      "role": true
+    }
+  ],
+  "blocked": [
+    {
+      "path": "/api/vitals",
+      "type": "fetch",
+      "file": false
+    },
+    {
+      "path": "/api/t",
+      "type": "ping",
+      "file": false
+    }
+  ]
+}
