@@ -1,0 +1,344 @@
+{
+  "format": "FormPilot JSON",
+  "version": 2,
+  "payload": {
+    "profiles": [
+      {
+        "schema": 2,
+        "id": "v1-active",
+        "name": "Example data and AI profile",
+        "facts": {
+          "Full name": "Asha Mira Example",
+          "First name": "Asha",
+          "Middle name": "Mira",
+          "Last name": "Example",
+          "Preferred name": "Asha",
+          "Date of birth": "2002-06-15",
+          "Gender": "Prefer not to say",
+          "Pronouns": "she/her",
+          "Nationality": "Indian",
+          "Languages": "English, Hindi",
+          "Biography": "I build software for searching small document collections.",
+          "Interests": "Information retrieval, accessible design",
+          "Personal email": "asha@example.org",
+          "Work email": "work@example.org",
+          "College email": "college@example.org",
+          "Alternate email": "alternate@example.org",
+          "Phone": "+12025550120",
+          "Alternate phone": "+12025550121",
+          "Country calling code": "+1",
+          "WhatsApp": "+12025550120",
+          "Address line 1": "14 Example Lane",
+          "Address line 2": "Unit 2",
+          "City": "Sample City",
+          "District": "Sample District",
+          "State": "Example State",
+          "Country": "India",
+          "Postal code": "000001",
+          "Permanent address": "14 Example Lane, Sample City",
+          "Current address": "14 Example Lane, Unit 2, Sample City",
+          "LinkedIn": "https://www.linkedin.com/in/example",
+          "GitHub": "https://github.com/example",
+          "Website": "https://example.org",
+          "Coding profile": "https://example.org/code",
+          "Portfolio": "https://example.org/work",
+          "LeetCode": "https://leetcode.com/u/example",
+          "Codeforces": "https://codeforces.com/profile/example",
+          "Kaggle": "https://www.kaggle.com/example",
+          "Hugging Face": "https://huggingface.co/example",
+          "College": "Example Engineering College",
+          "University": "Example University",
+          "Degree": "BTech",
+          "Branch": "Computer Science",
+          "Roll number": "DEMO-101",
+          "Enrollment number": "DEMO-2020-01",
+          "Graduation year": "2024",
+          "Joining year": "2020",
+          "Start date": "2020-08-01",
+          "End date": "2024-05-31",
+          "CGPA": "8.5",
+          "Percentage": "85",
+          "Coursework": "Algorithms, databases, information retrieval",
+          "Current company": "Example Lab",
+          "Designation": "Software developer",
+          "Professional summary": "I build document search tools and evaluate retrieval quality.",
+          "Work experience": "Two years building sample web applications.",
+          "Previous experience": "Student research assistant",
+          "Skills": "Python, SQL, TypeScript",
+          "Preferred roles": "Software engineering, AI engineering",
+          "Expected joining date": "2027-01-15",
+          "Availability": "Full time",
+          "Notice period": "Two weeks",
+          "Preferred locations": "Remote, Sample City",
+          "Expected compensation": "Open to discussion",
+          "Work authorization": "Discuss with applicant",
+          "Internship preferences": "Remote work, research internships",
+          "Project name": "Library Search",
+          "Technical challenge": "Matching paraphrased queries to the right passage",
+          "Model failures": "Short queries sometimes returned unrelated passages.",
+          "Description": "Built a search tool for a synthetic library catalogue.",
+          "Technologies": "Python, SQLite",
+          "Responsibilities": "Implemented indexing and evaluated sample queries.",
+          "Repository URL": "https://github.com/example/library-search",
+          "Demo URL": "https://example.org/library-search",
+          "Certifications": "Example database course",
+          "Awards": "Demo project award",
+          "Hackathons": "Example student hackathon",
+          "Publications": "Example lab technical note",
+          "Research experience": "Compared keyword and semantic retrieval on a small synthetic corpus."
+        },
+        "docs": [
+          {
+            "id": "sde",
+            "name": "Example-SDE.docx",
+            "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            "size": 870,
+            "text": "Asha Mira Example — Software engineering résumé. Built a library search tool using Python and SQL.",
+            "data": "UEsDBBQAAAgIAAAAAAB0JJxTuwAAAD4BAAATAAAAW0NvbnRlbnRfVHlwZXNdLnhtbJWQuQ7CMAyGX6XKiqgRAwNquwArMPACVuq2EbkUuxxvT8o1sDHa//FZrk73SFzcnPVcq0EkrgFYD+SQyxDJZ6ULyaHkMfUQUZ+xJ1guFivQwQt5mcvUoZpqSx2OVordLa/ZBF+rRJZVsXkZJ1atMEZrNErW4eLbH8r8TShz8unhwUSeZYOCpjpcKCXTUnHEJHt0uQ6uIbXQBj26jCgn41+80HVG0zc/tcUUNDEb3ztbfhWHxn/ugOfbmgdQSwMEFAAACAgAAAAAAGF7L0OJAAAA8gAAAAsAAABfcmVscy8ucmVsc43POw4CIRAG4KsQDrCzWlgYoLLZ1ngBAsMjLo8MGPX2UlisxsJy5p98f0accdU9ltxCrI090pqb5KH3egRoJmDSbSoV80hcoaT7GMlD1eaqPcJ+ng9AW4MrsTXZYiWnxe44uzwr/mMX56LBUzG3hLn/qPi6GLImj13yeyEL9r2eBstBCfh4Ub0AUEsDBBQAAAgIAAAAAAC/zKTrygAAAAMBAAARAAAAd29yZC9kb2N1bWVudC54bWxFj8FtwzAMRVchMoAV9NCD4Rhogd4aIEUmYGTGFiCJAkVD8a1DZInMkU06SS330Mv7IAn8/9mVdmA7B4oKt+BjbsthN6mm1phsJwqYG04U19uVJaCuo4ymsAxJ2FLOLo7Bm5f9/tUEdHHXd6W98LBUTRVSof1bnhCOThA+bhiSJ/j5vsOZr1pQCCiOLhLJagfyfOQ5PB8NvM/OKyB4dxGUBTKh2AmU2cNco+G06MQRMA5w/vpsOlOzKmXj1iCT1ZOYbfFXzfy/3f8CUEsBAhQAFAAACAgAAAAAAHQknFO7AAAAPgEAABMAAAAAAAAAAAAAAAAAAAAAAFtDb250ZW50X1R5cGVzXS54bWxQSwECFAAUAAAICAAAAAAAYXsvQ4kAAADyAAAACwAAAAAAAAAAAAAAAADsAAAAX3JlbHMvLnJlbHNQSwECFAAUAAAICAAAAAAAv8yk68oAAAADAQAAEQAAAAAAAAAAAAAAAACeAQAAd29yZC9kb2N1bWVudC54bWxQSwUGAAAAAAMAAwC5AAAAlwIAAAAA",
+            "exclude": false
+          },
+          {
+            "id": "ai",
+            "name": "Example-Data-AI.pdf",
+            "mime": "application/pdf",
+            "size": 3302,
+            "text": "Asha Mira Example - Data and AI resume. Evaluated retrieval on a synthetic library catalogue.",
+            "data": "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eURhdGU+MjAyNi0xMi0xOVQxNTo1ODowMiswNTozMDwveG1wOk1vZGlmeURhdGU+Cjx4bXA6Q3JlYXRlRGF0ZT4yMDI2LTEyLTE5VDE1OjU4OjAyKzA1OjMwPC94bXA6Q3JlYXRlRGF0ZT4KPHhtcDpNZXRhZGF0YURhdGU+MjAyNi0xMi0xOVQxNTo1ODowMiswNTozMDwveG1wOk1ldGFkYXRhRGF0ZT4KPHhtcDpDcmVhdG9yVG9vbD5Vbmtub3duQXBwbGljYXRpb248L3htcDpDcmVhdG9yVG9vbD48L3JkZjpEZXNjcmlwdGlvbj4KPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09J2h0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8nIHhtcE1NOkRvY3VtZW50SUQ9J3V1aWQ6NmI0YjMyYjgtMzNiMy0xMWZkLTAwMDAtOWI0Mzg1MmNlZTIwJy8+CjxyZGY6RGVzY3JpcHRpb24gcmRmOmFib3V0PSIiIHhtbG5zOnhtcE1NPSdodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vJyB4bXBNTTpSZW5kaXRpb25DbGFzcz0nZGVmYXVsdCcvPgo8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIiB4bWxuczp4bXBNTT0naHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLycgeG1wTU06VmVyc2lvbklEPScxJy8+CjxyZGY6RGVzY3JpcHRpb24gcmRmOmFib3V0PSIiIHhtbG5zOmRjPSdodHRwOi8vcHVybC5vcmcvZGMvZWxlbWVudHMvMS4xLycgZGM6Zm9ybWF0PSdhcHBsaWNhdGlvbi9wZGYnPjxkYzp0aXRsZT48cmRmOkFsdD48cmRmOmxpIHhtbDpsYW5nPSd4LWRlZmF1bHQnPlVudGl0bGVkPC9yZGY6bGk+PC9yZGY6QWx0PjwvZGM6dGl0bGU+PC9yZGY6RGVzY3JpcHRpb24+CjwvcmRmOlJERj4KPC94OnhtcG1ldGE+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKPD94cGFja2V0IGVuZD0ndyc/PgplbmRzdHJlYW0KZW5kb2JqCjIgMCBvYmoKPDwvUHJvZHVjZXIoR1BMIEdob3N0c2NyaXB0IDEwLjA2LjApCi9DcmVhdGlvbkRhdGUoRDoyMDI2MTIxOTE1NTgwMiswNSczMCcpCi9Nb2REYXRlKEQ6MjAyNjEyMTkxNTU4MDIrMDUnMzAnKT4+ZW5kb2JqCnhyZWYKMCAxMQowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDA3MDMgMDAwMDAgbiAKMDAwMDAwMjgwMyAwMDAwMCBuIAowMDAwMDAwNjQ0IDAwMDAwIG4gCjAwMDAwMDA1MDMgMDAwMDAgbiAKMDAwMDAwMDI2NiAwMDAwMCBuIAowMDAwMDAwNDg0IDAwMDAwIG4gCjAwMDAwMDExOTUgMDAwMDAgbiAKMDAwMDAwMDc2OCAwMDAwMCBuIAowMDAwMDAwNzk3IDAwMDAwIG4gCjAwMDAwMDEyNzMgMDAwMDAgbiAKdHJhaWxlcgo8PCAvU2l6ZSAxMSAvUm9vdCAxIDAgUiAvSW5mbyAyIDAgUgovSUQgWzw1RTZGQkQ4MEUyQkUyODgyQTg1MTkwM0VBNTU2NzE0MT48NUU2RkJEODBFMkJFMjg4MkE4NTE5MDNFQTU1NjcxNDE+XQo+PgpzdGFydHhyZWYKMjkyOQolJUVPRgo=",
+            "exclude": false
+          }
+        ],
+        "context": "Synthetic example. The library catalogue contains invented records.",
+        "style": "Use concise first-person answers.",
+        "extra": [
+          {
+            "name": "Preferred editor",
+            "aliases": "Editor of choice, Primary IDE",
+            "value": "VS Code"
+          }
+        ],
+        "records": [
+          {
+            "id": "project-2",
+            "type": "Project",
+            "facts": {
+              "Project name": "Study Planner",
+              "Description": "Built a calendar for study sessions.",
+              "Technologies": "TypeScript"
+            }
+          },
+          {
+            "id": "education-2",
+            "type": "Education",
+            "facts": {
+              "College": "Example Continuing Education Centre",
+              "Degree": "Certificate",
+              "Coursework": "Database design"
+            }
+          },
+          {
+            "id": "career-2",
+            "type": "Career",
+            "facts": {
+              "Current company": "Example Studio",
+              "Designation": "Student developer"
+            }
+          }
+        ],
+        "prefs": {
+          "keepOriginal": true,
+          "attachResume": true,
+          "defaultResume": "ai",
+          "documents": false,
+          "personalize": false,
+          "overwrite": false,
+          "language": "English",
+          "tone": "Concise",
+          "theme": "system",
+          "sentiment": "neutral",
+          "numeric": "high",
+          "reverse": false,
+          "course": "The worked examples helped me practice.",
+          "faculty": "The instructor explained the exercises clearly.",
+          "comment": "More practice time would help."
+        }
+      },
+      {
+        "schema": 2,
+        "id": "example-sde",
+        "name": "Example software engineering profile",
+        "facts": {
+          "Full name": "Asha Mira Example",
+          "First name": "Asha",
+          "Middle name": "Mira",
+          "Last name": "Example",
+          "Preferred name": "Asha",
+          "Date of birth": "2002-06-15",
+          "Gender": "Prefer not to say",
+          "Pronouns": "she/her",
+          "Nationality": "Indian",
+          "Languages": "English, Hindi",
+          "Biography": "I build software for searching small document collections.",
+          "Interests": "Information retrieval, accessible design",
+          "Personal email": "asha@example.org",
+          "Work email": "work@example.org",
+          "College email": "college@example.org",
+          "Alternate email": "alternate@example.org",
+          "Phone": "+12025550120",
+          "Alternate phone": "+12025550121",
+          "Country calling code": "+1",
+          "WhatsApp": "+12025550120",
+          "Address line 1": "14 Example Lane",
+          "Address line 2": "Unit 2",
+          "City": "Sample City",
+          "District": "Sample District",
+          "State": "Example State",
+          "Country": "India",
+          "Postal code": "000001",
+          "Permanent address": "14 Example Lane, Sample City",
+          "Current address": "14 Example Lane, Unit 2, Sample City",
+          "LinkedIn": "https://www.linkedin.com/in/example",
+          "GitHub": "https://github.com/example",
+          "Website": "https://example.org",
+          "Coding profile": "https://example.org/code",
+          "Portfolio": "https://example.org/work",
+          "LeetCode": "https://leetcode.com/u/example",
+          "Codeforces": "https://codeforces.com/profile/example",
+          "Kaggle": "https://www.kaggle.com/example",
+          "Hugging Face": "https://huggingface.co/example",
+          "College": "Example Engineering College",
+          "University": "Example University",
+          "Degree": "BTech",
+          "Branch": "Computer Science",
+          "Roll number": "DEMO-101",
+          "Enrollment number": "DEMO-2020-01",
+          "Graduation year": "2024",
+          "Joining year": "2020",
+          "Start date": "2020-08-01",
+          "End date": "2024-05-31",
+          "CGPA": "8.5",
+          "Percentage": "85",
+          "Coursework": "Algorithms, databases, information retrieval",
+          "Current company": "Example Lab",
+          "Designation": "Software developer",
+          "Professional summary": "I build document search tools and evaluate retrieval quality.",
+          "Work experience": "Two years building sample web applications.",
+          "Previous experience": "Student research assistant",
+          "Skills": "Python, SQL, TypeScript",
+          "Preferred roles": "Software developer",
+          "Expected joining date": "2027-01-15",
+          "Availability": "Full time",
+          "Notice period": "Two weeks",
+          "Preferred locations": "Remote, Sample City",
+          "Expected compensation": "Open to discussion",
+          "Work authorization": "Discuss with applicant",
+          "Internship preferences": "Remote work, research internships",
+          "Project name": "Library Search",
+          "Technical challenge": "Matching paraphrased queries to the right passage",
+          "Model failures": "Short queries sometimes returned unrelated passages.",
+          "Description": "Built a search tool for a synthetic library catalogue.",
+          "Technologies": "Python, SQLite",
+          "Responsibilities": "Implemented indexing and evaluated sample queries.",
+          "Repository URL": "https://github.com/example/library-search",
+          "Demo URL": "https://example.org/library-search",
+          "Certifications": "Example database course",
+          "Awards": "Demo project award",
+          "Hackathons": "Example student hackathon",
+          "Publications": "Example lab technical note",
+          "Research experience": "Compared keyword and semantic retrieval on a small synthetic corpus."
+        },
+        "docs": [
+          {
+            "id": "sde",
+            "name": "Example-SDE.docx",
+            "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            "size": 870,
+            "text": "Asha Mira Example — Software engineering résumé. Built a library search tool using Python and SQL.",
+            "data": "UEsDBBQAAAgIAAAAAAB0JJxTuwAAAD4BAAATAAAAW0NvbnRlbnRfVHlwZXNdLnhtbJWQuQ7CMAyGX6XKiqgRAwNquwArMPACVuq2EbkUuxxvT8o1sDHa//FZrk73SFzcnPVcq0EkrgFYD+SQyxDJZ6ULyaHkMfUQUZ+xJ1guFivQwQt5mcvUoZpqSx2OVordLa/ZBF+rRJZVsXkZJ1atMEZrNErW4eLbH8r8TShz8unhwUSeZYOCpjpcKCXTUnHEJHt0uQ6uIbXQBj26jCgn41+80HVG0zc/tcUUNDEb3ztbfhWHxn/ugOfbmgdQSwMEFAAACAgAAAAAAGF7L0OJAAAA8gAAAAsAAABfcmVscy8ucmVsc43POw4CIRAG4KsQDrCzWlgYoLLZ1ngBAsMjLo8MGPX2UlisxsJy5p98f0accdU9ltxCrI090pqb5KH3egRoJmDSbSoV80hcoaT7GMlD1eaqPcJ+ng9AW4MrsTXZYiWnxe44uzwr/mMX56LBUzG3hLn/qPi6GLImj13yeyEL9r2eBstBCfh4Ub0AUEsDBBQAAAgIAAAAAAC/zKTrygAAAAMBAAARAAAAd29yZC9kb2N1bWVudC54bWxFj8FtwzAMRVchMoAV9NCD4Rhogd4aIEUmYGTGFiCJAkVD8a1DZInMkU06SS330Mv7IAn8/9mVdmA7B4oKt+BjbsthN6mm1phsJwqYG04U19uVJaCuo4ymsAxJ2FLOLo7Bm5f9/tUEdHHXd6W98LBUTRVSof1bnhCOThA+bhiSJ/j5vsOZr1pQCCiOLhLJagfyfOQ5PB8NvM/OKyB4dxGUBTKh2AmU2cNco+G06MQRMA5w/vpsOlOzKmXj1iCT1ZOYbfFXzfy/3f8CUEsBAhQAFAAACAgAAAAAAHQknFO7AAAAPgEAABMAAAAAAAAAAAAAAAAAAAAAAFtDb250ZW50X1R5cGVzXS54bWxQSwECFAAUAAAICAAAAAAAYXsvQ4kAAADyAAAACwAAAAAAAAAAAAAAAADsAAAAX3JlbHMvLnJlbHNQSwECFAAUAAAICAAAAAAAv8yk68oAAAADAQAAEQAAAAAAAAAAAAAAAACeAQAAd29yZC9kb2N1bWVudC54bWxQSwUGAAAAAAMAAwC5AAAAlwIAAAAA",
+            "exclude": false
+          },
+          {
+            "id": "ai",
+            "name": "Example-Data-AI.pdf",
+            "mime": "application/pdf",
+            "size": 3302,
+            "text": "Asha Mira Example - Data and AI resume. Evaluated retrieval on a synthetic library catalogue.",
+            "data": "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eURhdGU+MjAyNi0xMi0xOVQxNTo1ODowMiswNTozMDwveG1wOk1vZGlmeURhdGU+Cjx4bXA6Q3JlYXRlRGF0ZT4yMDI2LTEyLTE5VDE1OjU4OjAyKzA1OjMwPC94bXA6Q3JlYXRlRGF0ZT4KPHhtcDpNZXRhZGF0YURhdGU+MjAyNi0xMi0xOVQxNTo1ODowMiswNTozMDwveG1wOk1ldGFkYXRhRGF0ZT4KPHhtcDpDcmVhdG9yVG9vbD5Vbmtub3duQXBwbGljYXRpb248L3htcDpDcmVhdG9yVG9vbD48L3JkZjpEZXNjcmlwdGlvbj4KPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09J2h0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8nIHhtcE1NOkRvY3VtZW50SUQ9J3V1aWQ6NmI0YjMyYjgtMzNiMy0xMWZkLTAwMDAtOWI0Mzg1MmNlZTIwJy8+CjxyZGY6RGVzY3JpcHRpb24gcmRmOmFib3V0PSIiIHhtbG5zOnhtcE1NPSdodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vJyB4bXBNTTpSZW5kaXRpb25DbGFzcz0nZGVmYXVsdCcvPgo8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIiB4bWxuczp4bXBNTT0naHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLycgeG1wTU06VmVyc2lvbklEPScxJy8+CjxyZGY6RGVzY3JpcHRpb24gcmRmOmFib3V0PSIiIHhtbG5zOmRjPSdodHRwOi8vcHVybC5vcmcvZGMvZWxlbWVudHMvMS4xLycgZGM6Zm9ybWF0PSdhcHBsaWNhdGlvbi9wZGYnPjxkYzp0aXRsZT48cmRmOkFsdD48cmRmOmxpIHhtbDpsYW5nPSd4LWRlZmF1bHQnPlVudGl0bGVkPC9yZGY6bGk+PC9yZGY6QWx0PjwvZGM6dGl0bGU+PC9yZGY6RGVzY3JpcHRpb24+CjwvcmRmOlJERj4KPC94OnhtcG1ldGE+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKPD94cGFja2V0IGVuZD0ndyc/PgplbmRzdHJlYW0KZW5kb2JqCjIgMCBvYmoKPDwvUHJvZHVjZXIoR1BMIEdob3N0c2NyaXB0IDEwLjA2LjApCi9DcmVhdGlvbkRhdGUoRDoyMDI2MTIxOTE1NTgwMiswNSczMCcpCi9Nb2REYXRlKEQ6MjAyNjEyMTkxNTU4MDIrMDUnMzAnKT4+ZW5kb2JqCnhyZWYKMCAxMQowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDA3MDMgMDAwMDAgbiAKMDAwMDAwMjgwMyAwMDAwMCBuIAowMDAwMDAwNjQ0IDAwMDAwIG4gCjAwMDAwMDA1MDMgMDAwMDAgbiAKMDAwMDAwMDI2NiAwMDAwMCBuIAowMDAwMDAwNDg0IDAwMDAwIG4gCjAwMDAwMDExOTUgMDAwMDAgbiAKMDAwMDAwMDc2OCAwMDAwMCBuIAowMDAwMDAwNzk3IDAwMDAwIG4gCjAwMDAwMDEyNzMgMDAwMDAgbiAKdHJhaWxlcgo8PCAvU2l6ZSAxMSAvUm9vdCAxIDAgUiAvSW5mbyAyIDAgUgovSUQgWzw1RTZGQkQ4MEUyQkUyODgyQTg1MTkwM0VBNTU2NzE0MT48NUU2RkJEODBFMkJFMjg4MkE4NTE5MDNFQTU1NjcxNDE+XQo+PgpzdGFydHhyZWYKMjkyOQolJUVPRgo=",
+            "exclude": false
+          }
+        ],
+        "context": "Synthetic example. The library catalogue contains invented records.",
+        "style": "Use concise first-person answers.",
+        "extra": [
+          {
+            "name": "Preferred editor",
+            "aliases": "Editor of choice, Primary IDE",
+            "value": "VS Code"
+          }
+        ],
+        "records": [
+          {
+            "id": "project-2",
+            "type": "Project",
+            "facts": {
+              "Project name": "Study Planner",
+              "Description": "Built a calendar for study sessions.",
+              "Technologies": "TypeScript"
+            }
+          },
+          {
+            "id": "education-2",
+            "type": "Education",
+            "facts": {
+              "College": "Example Continuing Education Centre",
+              "Degree": "Certificate",
+              "Coursework": "Database design"
+            }
+          },
+          {
+            "id": "career-2",
+            "type": "Career",
+            "facts": {
+              "Current company": "Example Studio",
+              "Designation": "Student developer"
+            }
+          }
+        ],
+        "prefs": {
+          "keepOriginal": true,
+          "attachResume": true,
+          "defaultResume": "sde",
+          "documents": false,
+          "personalize": false,
+          "overwrite": false,
+          "language": "English",
+          "tone": "Concise",
+          "theme": "system",
+          "sentiment": "neutral",
+          "numeric": "high",
+          "reverse": false,
+          "course": "The worked examples helped me practice.",
+          "faculty": "The instructor explained the exercises clearly.",
+          "comment": "More practice time would help."
+        }
+      }
+    ],
+    "providers": [
+      {
+        "id": "active",
+        "provider": "OpenRouter",
+        "base": "",
+        "model": "openrouter/free",
+        "paid": false,
+        "fallback": false
+      },
+      {
+        "id": "fallback",
+        "provider": "Ollama",
+        "base": "http://localhost:11434",
+        "model": "llama3.2",
+        "paid": false,
+        "fallback": true
+      }
+    ]
+  }
+}
